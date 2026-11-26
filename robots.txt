@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jattink34-oss.github.io/nanhebhakt/sitemap.xml
